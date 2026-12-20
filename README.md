@@ -6,6 +6,7 @@
 
 | 날짜 | 핵심 주제 | 파일 링크 |
 |---|---|---|
+| 2026-12-21 | 제조업 자율운영 로드맵·AI 팩토리 성과 · 에이전틱 AI 얼라이언스 335개사 · 여기어때 AX 1년(통제→승인) · AI 에이전트 내부통제 실험 · Claude Code 2.1.353 게이트웨이 401 | [briefings/2026-12-21.md](briefings/2026-12-21.md) |
 | 2026-12-20 | 현업이 만드는 AI 도구(노코드 에이전트·Quick Apps) · MCP 서버 보안 점검 도구 · Claude Code self-hosted Agent Proxy | [briefings/2026-12-20.md](briefings/2026-12-20.md) |
 | 2026-12-19 | 에이전트 팀(반도체 3사 21종) · Proxmox AI 인프라 · LiteLLM 치명 권고 2건 · MCP 서버 스킬 정식 출시 | [briefings/2026-12-19.md](briefings/2026-12-19.md) |
 | 2026-12-18 | 고객 사양 검토 2주→1시간 · '가성불량' AI · MLOps 템플릿·파이프라인 · CI/CD 러너 격리 · Claude Code 파워 유저 팁 | [briefings/2026-12-18.md](briefings/2026-12-18.md) |
