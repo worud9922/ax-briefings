@@ -1,0 +1,34 @@
+# AI·AX 모닝 브리핑 아카이브
+
+제조·장비 기업 AX 기획, 사내 시스템 개발·배포·운영, AI 보안, 클로드·AI 코딩 실전 팁을 매일 정리한 아카이브입니다. 노트북에서 바로 꺼내 볼 수 있게 날짜별 마크다운으로 보관합니다.
+
+## 날짜별 목차
+
+| 날짜 | 핵심 주제 | 파일 링크 |
+|---|---|---|
+| 2026-12-20 | 현업이 만드는 AI 도구(노코드 에이전트·Quick Apps) · MCP 서버 보안 점검 도구 · Claude Code self-hosted Agent Proxy | [briefings/2026-12-20.md](briefings/2026-12-20.md) |
+| 2026-12-19 | 에이전트 팀(반도체 3사 21종) · Proxmox AI 인프라 · LiteLLM 치명 권고 2건 · MCP 서버 스킬 정식 출시 | [briefings/2026-12-19.md](briefings/2026-12-19.md) |
+| 2026-12-18 | 고객 사양 검토 2주→1시간 · '가성불량' AI · MLOps 템플릿·파이프라인 · CI/CD 러너 격리 · Claude Code 파워 유저 팁 | [briefings/2026-12-18.md](briefings/2026-12-18.md) |
+| 2026-12-17 | 조색 노하우 데이터화 · 포스코 AI 조정 제안 · LLM 게이트웨이 · 바이브 코딩 거버넌스 3계층 · Claude Code v2.1.349 | [briefings/2026-12-17.md](briefings/2026-12-17.md) |
+| 2026-12-16 | 네이버 '버드' 출시 · 사내 데이터 MCP 연결 · AI 개발 공수 32.7% 절감 · 장비 진단 SW 업데이트 공격 · Claude Code v2.1.348 | [briefings/2026-12-16.md](briefings/2026-12-16.md) |
+| 2026-12-15 | GMP QA 에이전트 · 구매 단가 조회 50분→20초 · 근태·급여 내재화 · Vite 개발서버 취약점 · Claude Code v2.1.347 | [briefings/2026-12-15.md](briefings/2026-12-15.md) |
+| 2026-12-14 | EY AI 도입 조사(95% vs 35%) · LG전자 R&D 검색 · 사내 GPU 오픈모델 3.4배 절감 · PostHog 키 329개 유출 · 검사 훅 | [briefings/2026-12-14.md](briefings/2026-12-14.md) |
+| 2026-12-13 | LangChain 라우팅 비용 42% 절감 · GPT-5·o3 종료 · 주변 부품 보안 3건 · Cloudflare Infire · security-audit · Ponytail 5 | [briefings/2026-12-13.md](briefings/2026-12-13.md) |
+| 2026-12-12 | GPT-6.3 Astra · CJ온스타일 클로드 엔터프라이즈 · GitLab 프롬프트 주입 · ClickFix+OpenCode · pi_agent_rust · Claude Code v2.1.346 | [briefings/2026-12-12.md](briefings/2026-12-12.md) |
+| 2026-12-11 | 클로드 듀엣 정식 출시 · MS 오토파일럿·AWS 퀵 독스 · OpenClaw 메일 주입 · 되짚기 어려운 지시문 3건 · vLLM Rust · Claude Code v2.1.345 | [briefings/2026-12-11.md](briefings/2026-12-11.md) |
+| 2026-12-10 | 구글 Gemini 에이전트·미니 · 에이전트 컨텍스트 표준화 · NHI 거버넌스 · Mops Stealer 3,500건 · Rust 3바이너리 RAM 98.6배 절감 · Claude Code 2.1.341 | [briefings/2026-12-10.md](briefings/2026-12-10.md) |
+| 2026-12-09 | 한컴 에이전틱 OS 베타 · Gemini 4 기업 사례 · OpenAI Dotmail · ReLeak(코파일럿) · Unit 42 531개 도메인 · TorcLM · Claude Code 2.1.340 | [briefings/2026-12-09.md](briefings/2026-12-09.md) |
+
+## 폴더 구조
+
+```
+.
+├── README.md
+└── briefings/
+    ├── 2026-12-09.md
+    ├── 2026-12-10.md
+    ├── ...
+    └── 2026-12-20.md
+```
+
+하루치는 `briefings/YYYY-MM-DD.md` 한 파일에 담겨 있습니다. 파일 구성은 오늘의 핵심 요약 → ① AI·AX 최신 소식 → ② AI 보안 → ③ AI 개발 언어 & 인프라 → ④ 클로드·AI 코딩 실전 활용법 → 오늘의 한 줄 순이며, 각 항목 끝에 원문 URL을 그대로 달아 두었습니다.
